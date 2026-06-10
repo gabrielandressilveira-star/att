@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arena — Notícias Esportivas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght=400;500;600&family=Syne:wght=700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <input type="radio" name="page" id="tab-home" checked />
+  <input type="radio" name="page" id="tab-classificacao" />
+  <input type="radio" name="page" id="tab-galeria" />
+  <input type="radio" name="page" id="tab-contato" />
+ 
+  <input type="radio" name="font-size" id="size-sm" />
+  <input type="radio" name="font-size" id="size-md" checked />
+  <input type="radio" name="font-size" id="size-lg" />
+  <input type="radio" name="font-size" id="size-xl" />
+ 
+  <input type="checkbox" id="toggle-menu" />
+ 
+  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
+ 
+  <nav class="sidebar-nav" aria-label="Navegação principal">
+    <div class="nav-logo">
+      <a href="#">Arena<span>.</span></a>
+      <p>Notícias Esportivas</p>
+    </div>
+ 
+    <p class="nav-section-title">Menu</p>
+    <ul class="nav-items" role="list">
+      <li>
+        <label for="tab-home" class="nav-item item-home">
+          <span class="nav-icon">🏠</span> Início
+          <span class="nav-badge">Ao Vivo</span>
+        </label>
+      </li>
+      <li>
+        <label for="tab-classificacao" class="nav-item item-classificacao">
+          <span class="nav-icon">📊</span> Classificação
+        </label>
+      </li>
+      <li>
+        <label for="tab-galeria" class="nav-item item-galeria">
+          <span class="nav-icon">🖼️</span> Galeria
+        </label>
+      </li>
+      <li>
+        <label for="tab-contato" class="nav-item item-contato">
+          <span class="nav-icon">✉️</span> Contato
+        </label>
+      </li>
+    </ul>
+ 
+ 
+    <div class="nav-font-ctrl">
+      <p>Tamanho da fonte</p>
+      <div class="font-btns" role="group" aria-label="Ajuste de fonte">
+        <label for="size-sm" class="font-btn btn-sm" title="Fonte pequena">a</label>
+        <label for="size-md" class="font-btn btn-md" title="Fonte padrão">A</label>
+        <label for="size-lg" class="font-btn btn-lg" title="Fonte grande">A</label>
+        <label for="size-xl" class="font-btn btn-xl" title="Fonte extra grande">A</label>
+      </div>
+    </div>
+  </nav>
+ 
+  <label for="toggle-menu" class="nav-toggle" aria-label="Abrir menu">☰</label>
+ 
+  <div class="main-wrapper">
+ 
+    <div class="topbar">
+      <div class="topbar-left" id="pageTitle">
+        <span class="view-title-home">Início <span>— Últimas Notícias</span></span>
+        <span class="view-title-classificacao">Classificação <span>— Série A 2026</span></span>
+        <span class="view-title-galeria">Galeria <span>— Registros visuais</span></span>
+        <span class="view-title-contato">Contato <span>— Fale conosco</span></span>
+      </div>
+      <div class="topbar-right">
+        <span class="live-dot">Plantão ao vivo</span>
+        <time style="font-size:var(--fs-sm);color:var(--c-muted);">10/06/2026</time>
+      </div>
+    </div>
+ 
+    <main id="main-content">
+ 
+      <section class="page view-home" aria-label="Página inicial">
+ 
+        <div class="section-label">
+          <h2>Destaques em Foco</h2>
+          <div class="section-line"></div>
+        </div>
+ 
+        <div class="hero-grid">
+          <article class="hero-main" tabindex="0">
+            <img
+              src="Neymar-6-e1780927106774-740x416.webp"
+              alt="Seleção Brasileira Copa 2026"
+              onerror="this.src='https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=900&q=80'"
+            />
+
+            <div class="hero-body">
+              <span class="tag copa">Seleção Brasileira</span>
+              <h3>Ancelotti define escalação para a estreia do Brasil na Copa do Mundo 2026</h3>
+              <p>Brasil enfrenta o Marrocos no sábado. Neymar treina entre os titulares e assume a braçadeira de capitão.</p>
+              <div class="hero-meta">
+                <time datetime="2026-06-10">Atualizado há 12 min</time>
+                <span>·</span><span>GE Globo</span>
+              </div>
+            </div>
+          </article>
+ 
+          <div class="hero-side">
+            <article class="side-card" tabindex="0">
+              <img
+                src="https://footballtransfer.co.uk/wp-content/uploads/2025/05/Analyzing-Global-Football-Transfer-Market-Forecasts-for-2025.jpg"
+                alt="Mercado da bola transferências"
+                onerror="this.src='https://images.unsplash.com/photo-1516802273409-68526ee1bdd6?w=300&q=80'"
+              />
+              <div>
+                <span class="tag" style="background:var(--c-accent2);color:#fff;">Mercado</span>
+                <h3>Janela europeia tem recorde de propostas por joias do Barcelona</h3>
+                <div class="side-card-meta"><time>Há 1 hora</time> · UOL Esporte</div>
+              
+              </div>
+            </article>
+            <article class="side-card" tabindex="0">
+              <img
+                src="OIP (2).webp"
+                alt="Brasileirão Série A jogo"
+                onerror="this.src='https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=300&q=80'"
+              />
+              <div>
+                <span class="tag">Brasileirão</span>
+                <h3>Pausa da Data FIFA dá respiro a Corinthians e Flamengo na briga pelo topo</h3>
+                <div class="side-card-meta"><time>Há 3 horas</time> · ESPN Brasil</div>
+              </div>
+            </article>
+          </div>
+        </div>
+ 
+        <div class="copa-banner">
+          <div class="copa-icon">🏆</div>
+          <div class="copa-body">
+            <h3>Copa do Mundo FIFA 2026 — América do Norte</h3>
+            <p>A maior edição da história: 48 seleções, 16 cidades-sede nos EUA, México e Canadá.</p>
+          </div>
+          <div class="copa-stats">
+            <div class="copa-stat">
+              <div class="copa-stat-num">48</div>
+              <div class="copa-stat-label">Seleções</div>
+            </div>
+            <div class="copa-stat">
+              <div class="copa-stat-num">16</div>
+              <div class="copa-stat-label">Cidades-sede</div>
+            </div>
+            <div class="copa-stat">
+              <div class="copa-stat-num">104</div>
+              <div class="copa-stat-label">Jogos</div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="section-label" style="margin-top:0.5rem;">
+          <h2>Mais Esportes</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="outros-grid">
+          <article class="outro-card" tabindex="0">
+            <img
+              src="https://www.turista-fc.com/wp-content/uploads/2022/09/Mundial-de-Volei-Brasil-x-Serbia-final-2.jpg"
+              alt="Vôlei Brasil seleção"
+              onerror="this.src='https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=500&q=80'"
+            />
+            <div class="outro-body">
+              <span class="tag" style="background:#3b82f6;color:#fff;">Vôlei</span>
+              <h3>Seleção Brasileira feminina vence a Polônia e lidera o ranking da FIVB</h3>
+              <div class="outro-meta"><time>Há 5 horas</time> · Sportv</div>
+            </div>
+          </article>
+          <article class="outro-card" tabindex="0">
+            <img
+              src="https://spaindailymail.s3.ap-southeast-1.amazonaws.com/uploads/1748680819_2025-05-26_18-00-56_Formula_1_News_Scenes_from_2025_Spanish_GP_-_Sunday__1_.jpg"
+              alt="Fórmula 1 corrida 2025"
+              onerror="this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&q=80'"
+            />
+            <div class="outro-body">
+              <span class="tag" style="background:#ef4444;color:#fff;">Fórmula 1</span>
+              <h3>Verstappen domina o GP da Espanha e amplia vantagem no Mundial de pilotos</h3>
+              <div class="outro-meta"><time>Há 8 horas</time> · Motorsport</div>
+            </div>
+          </article>
+          <article class="outro-card" tabindex="0">
+            <img
+              src="https://tennisticketing.eu/wp-content/uploads/2025/04/Alcaraz-vs-Sinner-Roland-Garros-2025.jpg"
+              alt="Tênis Roland Garros"
+              onerror="this.src='https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?w=500&q=80'"
+            />
+            <div class="outro-body">
+              <span class="tag" style="background:#a855f7;color:#fff;">Tênis</span>
+              <h3>Alcaraz bate Sinner em Roland Garros em jogo épico de cinco sets</h3>
+              <div class="outro-meta"><time>Ontem</time> · Tennis World</div>
+            </div>
+          </article>
+        </div>
+ 
+        <div class="section-label" style="margin-top:2.5rem;">
+          <h2>Resultados Recentes</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="scores-row">
+          <div class="score-card">
+            <div class="score-comp">Brasileirão · Série A</div>
+            <div class="score-teams">
+              <div class="score-team"><div class="score-team-name">Corinthians</div></div>
+              <div class="score-result"><span class="score-num">2</span><span class="score-sep">×</span><span class="score-num">1</span></div>
+              <div class="score-team"><div class="score-team-name">Flamengo</div></div>
+            </div>
+            <div class="score-status final">Encerrado</div>
+          </div>
+          <div class="score-card">
+            <div class="score-comp">Brasileirão · Série A</div>
+            <div class="score-teams">
+              <div class="score-team"><div class="score-team-name">São Paulo</div></div>
+              <div class="score-result"><span class="score-num">3</span><span class="score-sep">×</span><span class="score-num">0</span></div>
+              <div class="score-team"><div class="score-team-name">Vasco</div></div>
+            </div>
+            <div class="score-status final">Encerrado</div>
+          </div>
+          <div class="score-card">
+            <div class="score-comp">Brasileirão · Série A</div>
+            <div class="score-teams">
+              <div class="score-team"><div class="score-team-name">Palmeiras</div></div>
+              <div class="score-result"><span class="score-num">1</span><span class="score-sep">×</span><span class="score-num">1</span></div>
+              <div class="score-team"><div class="score-team-name">Cruzeiro</div></div>
+            </div>
+            <div class="score-status final">Encerrado</div>
+          </div>
+          <div class="score-card">
+            <div class="score-comp">Amistoso Internacional</div>
+            <div class="score-teams">
+              <div class="score-team"><div class="score-team-name">Brasil</div></div>
+              <div class="score-result"><span class="score-num score-upcoming">–</span><span class="score-sep">×</span><span class="score-num score-upcoming">–</span></div>
+              <div class="score-team"><div class="score-team-name">Marrocos</div></div>
+            </div>
+            <div class="score-status upcoming">Sáb · 18h00</div>
+          </div>
+        </div>
+ 
+      </section>
+ 
+      <section class="page view-classificacao" aria-label="Classificação">
+        <div class="section-label">
+          <h2>Tabela de Classificação — Brasileirão 2026</h2>
+          <div class="section-line"></div>
+        </div>
+ 
+        <div class="standings-table-wrap">
+          <table class="standings-table">
+            <thead>
+              <tr>
+                <th>Pos</th>
+                <th>Clube</th>
+                <th>Pts</th>
+                <th title="Jogos">J</th>
+                <th title="Vitórias">V</th>
+                <th title="Empates">E</th>
+                <th title="Derrotas">D</th>
+                <th title="Gols Marcados">GM</th>
+                <th title="Gols Sofridos">GS</th>
+                <th title="Saldo">SG</th>
+                <th>Forma</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="pos g">1</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr cor">COR</div> Corinthians</div></td>
+                <td><span class="pts-cell">23</span></td>
+                <td>10</td><td>7</td><td>2</td><td>1</td><td>18</td><td>8</td><td>+10</td>
+                <td><div class="form-dots"><span class="fd w">V</span><span class="fd w">V</span><span class="fd d">E</span><span class="fd w">V</span><span class="fd w">V</span></div></td>
+              </tr>
+              <tr>
+                <td><span class="pos lib">2</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr fla">FLA</div> Flamengo</div></td>
+                <td><span class="pts-cell">21</span></td>
+                <td>10</td><td>6</td><td>3</td><td>1</td><td>20</td><td>10</td><td>+10</td>
+                <td><div class="form-dots"><span class="fd d">E</span><span class="fd w">V</span><span class="fd w">V</span><span class="fd d">E</span><span class="fd w">V</span></div></td>
+              </tr>
+              <tr>
+                <td><span class="pos lib">3</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr pal">PAL</div> Palmeiras</div></td>
+                <td><span class="pts-cell">19</span></td>
+                <td>10</td><td>6</td><td>1</td><td>3</td><td>15</td><td>11</td><td>+4</td>
+                <td><div class="form-dots"><span class="fd l">D</span><span class="fd w">V</span><span class="fd w">V</span><span class="fd w">V</span><span class="fd d">E</span></div></td>
+              </tr>
+              <tr>
+                <td><span class="pos lib">4</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr sao">SAO</div> São Paulo</div></td>
+                <td><span class="pts-cell">18</span></td>
+                <td>10</td><td>5</td><td>3</td><td>2</td><td>14</td><td>9</td><td>+5</td>
+                <td><div class="form-dots"><span class="fd w">V</span><span class="fd d">E</span><span class="fd l">D</span><span class="fd w">V</span><span class="fd w">V</span></div></td>
+              </tr>
+              <tr>
+                <td><span class="pos">5</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr cru">CRU</div> Cruzeiro</div></td>
+                <td><span class="pts-cell">17</span></td>
+                <td>10</td><td>5</td><td>2</td><td>3</td><td>13</td><td>12</td><td>+1</td>
+                <td><div class="form-dots"><span class="fd d">E</span><span class="fd w">V</span><span class="fd w">V</span><span class="fd l">D</span><span class="fd d">E</span></div></td>
+              </tr>
+              <tr>
+                <td><span class="pos">6</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr int">INT</div> Internacional</div></td>
+                <td><span class="pts-cell">16</span></td>
+                <td>10</td><td>4</td><td>4</td><td>2</td><td>12</td><td>10</td><td>+2</td>
+                <td><div class="form-dots"><span class="fd w">V</span><span class="fd l">D</span><span class="fd d">E</span><span class="fd w">V</span><span class="fd d">E</span></div></td>
+              </tr>
+              <tr>
+                <td><span class="pos">7</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr cam">CAM</div> Atlético-MG</div></td>
+                <td><span class="pts-cell">15</span></td>
+                <td>10</td><td>4</td><td>3</td><td>3</td><td>11</td><td>11</td><td>0</td>
+                <td><div class="form-dots"><span class="fd d">E</span><span class="fd l">D</span><span class="fd w">V</span><span class="fd w">V</span><span class="fd d">E</span></div></td>
+              </tr>
+              <tr>
+                <td><span class="pos">8</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr bah">BAH</div> Bahia</div></td>
+                <td><span class="pts-cell">13</span></td>
+                <td>10</td><td>3</td><td>4</td><td>3</td><td>10</td><td>13</td><td>-3</td>
+                <td><div class="form-dots"><span class="fd d">E</span><span class="fd w">V</span><span class="fd l">D</span><span class="fd d">E</span><span class="fd d">E</span></div></td>
+              </tr>
+              <tr>
+                <td><span class="pos">9</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr bot">BOT</div> Botafogo</div></td>
+                <td><span class="pts-cell">12</span></td>
+                <td>10</td><td>3</td><td>3</td><td>4</td><td>9</td><td>14</td><td>-5</td>
+                <td><div class="form-dots"><span class="fd l">D</span><span class="fd d">E</span><span class="fd w">V</span><span class="fd l">D</span><span class="fd d">E</span></div></td>
+              </tr>
+              <tr class="relegation-zone">
+                <td><span class="pos rel">10</span></td>
+                <td><div class="team-name-cell"><div class="team-abbr vas">VAS</div> Vasco</div></td>
+                <td><span class="pts-cell">9</span></td>
+                <td>10</td><td>2</td><td>3</td><td>5</td><td>8</td><td>17</td><td>-9</td>
+                <td><div class="form-dots"><span class="fd l">D</span><span class="fd l">D</span><span class="fd d">E</span><span class="fd l">D</span><span class="fd w">V</span></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+ 
+        <div class="standings-legend">
+          <div class="legend-item"><span class="legend-dot g"></span> Grupo da Libertadores</div>
+          <div class="legend-item"><span class="legend-dot lib"></span> Pré-Libertadores</div>
+          <div class="legend-item"><span class="legend-dot rel"></span> Zona de Rebaixamento</div>
+        </div>
+        <p class="standings-note">* Tabela simulada com base na rodada pré-Data FIFA de junho de 2026.</p>
+ 
+      </section>
+ 
+      <section class="page view-galeria" aria-label="Galeria de fotos">
+        <div class="section-label">
+          <h2>Galeria de Fotos</h2>
+          <div class="section-line"></div>
+        </div>
+ 
+        <div class="gallery-filters">
+          <button class="gf-btn gf-active">Todos</button>
+         
+        </div>
+ 
+        <div class="gallery-grid">
+ 
+          <div class="gallery-item gallery-item--large" tabindex="0">
+            <img
+              src="https://smdr.com.br/wp-content/uploads/2024/12/Copa-Do-Mundo-2026-Estadios-E-Momentos-Iconicos-1.jpg"
+              alt="Estádios Copa do Mundo 2026"
+              onerror="this.src='https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80'"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-tag copa">Copa 2026</span>
+              <h3>Estádios da Copa do Mundo 2026</h3>
+              <p>As arenas que vão receber as partidas na América do Norte.</p>
+            </div>
+          </div>
+ 
+          <div class="gallery-item" tabindex="0">
+            <img
+              src="https://imagens.mapupa.com/wp-content/uploads/2025/01/Brazil-Team-2026-World-Cup.jpg"
+              alt="Seleção Brasileira Copa 2026"
+              onerror="this.src='https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&q=80'"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-tag copa">Seleção</span>
+              <h3>Brasil na Copa 2026</h3>
+              <p>A Canarinho em busca do hexa.</p>
+            </div>
+          </div>
+ 
+          <div class="gallery-item" tabindex="0">
+            <img
+              src="OIP (3).webp"
+              alt="Corinthians x Santos Brasileirão"
+              onerror="this.src='https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600&q=80'"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Futebol</span>
+              <h3>Brasileirão Série A</h3>
+              <p>Clássico emocionante no campeonato nacional.</p>
+            </div>
+          </div>
+ 
+          <div class="gallery-item" tabindex="0">
+            <img
+              src=""
+              alt="GP Espanha Fórmula 1 2025"
+              onerror="this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=80'"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-tag f1">Fórmula 1</span>
+              <h3>GP da Espanha 2025</h3>
+              <p>Verstappen lidera a corrida em Montmeló.</p>
+            </div>
+          </div>
+ 
+          <div class="gallery-item" tabindex="0">
+            <img
+              src="https://www.turista-fc.com/wp-content/uploads/2022/09/Mundial-de-Volei-Brasil-x-Serbia-final-2.jpg"
+              alt="Vôlei Brasil x Sérvia final"
+              onerror="this.src='https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=600&q=80'"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-tag volei">Vôlei</span>
+              <h3>Mundial de Vôlei</h3>
+              <p>Brasil e Sérvia duelam na grande final.</p>
+            </div>
+          </div>
+ 
+          <div class="gallery-item" tabindex="0">
+            <img
+              src="https://tennisticketing.eu/wp-content/uploads/2025/04/Alcaraz-vs-Sinner-Roland-Garros-2025.jpg"
+              alt="Tênis Roland Garros Alcaraz Sinner"
+              onerror="this.src='https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?w=600&q=80'"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-tag tenis">Tênis</span>
+              <h3>Roland Garros 2025</h3>
+              <p>Alcaraz e Sinner no épico duelo de saibro.</p>
+            </div>
+          </div>
+ 
+          <div class="gallery-item" tabindex="0">
+            <img
+              src="OIP.jfif"
+              alt="Mercado de transferências futebol"
+              onerror="this.src='https://images.unsplash.com/photo-1569517282132-25d22f4573e6?w=600&q=80'"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-tag mercado">Mercado</span>
+              <h3>Janela de Transferências</h3>
+              <p>Movimentações bilionárias no mercado europeu.</p>
+            </div>
+          </div>
+ 
+          <div class="gallery-item" tabindex="0">
+            <img
+              src="https://www.obompastor.org.br/wp-content/uploads/2024/10/WhatsApp-Image-2024-10-17-at-12.19.37.jpeg"
+              alt="Copa 2026 sedes cidades"
+              onerror="this.src='https://images.unsplash.com/photo-1556056504-5c7696c4c28d?w=600&q=80'"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-tag copa">Copa 2026</span>
+              <h3>Cidades-Sede</h3>
+              <p>16 cidades nos EUA, México e Canadá.</p>
+            </div>
+          </div>
+ 
+          <div class="gallery-item gallery-item--large" tabindex="0">
+            <img
+              src="https://s2.glbimg.com/b6-uT0L94_jV7QcU5FHpX3RKMWU=/0x0:1920x1080/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/q/F/ZdA8dRQJaVNT7PMZBBAA/flamengo-x-palmeiras-brasileirao-2025.jpg"
+              alt="Flamengo x Palmeiras"
+              onerror="this.src='https://images.unsplash.com/photo-1522778526097-ce0a22ceb253?w=900&q=80'"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Futebol</span>
+              <h3>Flamengo × Corinthians</h3>
+              <p>O duelo dos gigantes do Brasileirão 2025.</p>
+            </div>
+          </div>
+ 
+        </div>
+      </section>
+ 
+      <section class="page view-contato" aria-label="Contato">
+        <div class="section-label">
+          <h2>Fale Conosco</h2>
+          <div class="section-line"></div>
+        </div>
+ 
+        <div class="form-layout">
+          <form class="form-card" onsubmit="handleSubmit(event)">
+            <h3>Envie uma Mensagem</h3>
+            <p>Dúvidas, críticas, sugestões ou denúncias esportivas — sua voz chega direto à nossa redação.</p>
+ 
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Nome <span class="req">*</span></label>
+                <input type="text" id="fname" name="nome" placeholder="Seu nome" required autocomplete="given-name" />
+              </div>
+              <div class="form-group">
+                <label for="lname">Sobrenome <span class="req">*</span></label>
+                <input type="text" id="lname" name="sobrenome" placeholder="Seu sobrenome" required autocomplete="family-name" />
+              </div>
+            </div>
+ 
+            <div class="form-group">
+              <label for="email">E-mail <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required autocomplete="email" />
+            </div>
+ 
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Telefone</label>
+                <input type="tel" id="phone" name="telefone" placeholder="(00) 00000-0000" autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="cidade">Cidade</label>
+                <input type="text" id="cidade" name="cidade" placeholder="Sua cidade" />
+              </div>
+            </div>
+ 
+            <div class="form-group">
+              <label for="assunto">Assunto <span class="req">*</span></label>
+              <select id="assunto" name="assunto" required>
+                <option value="" disabled selected>Selecione o assunto</option>
+                <option value="sugestao-pauta">Sugestão de pauta</option>
+                <option value="correcao">Correção de conteúdo</option>
+                <option value="duvida">Dúvida editorial</option>
+                <option value="publicidade">Publicidade e parcerias</option>
+                <option value="denuncia">Denúncia esportiva</option>
+                <option value="elogio">Elogio</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+ 
+            <div class="form-group">
+              <label for="esporte">Modalidade Esportiva</label>
+              <div class="esporte-chips">
+                <label class="chip"><input type="checkbox" name="esporte" value="futebol" /> ⚽ Futebol</label>
+                <label class="chip"><input type="checkbox" name="esporte" value="volei" /> 🏐 Vôlei</label>
+                <label class="chip"><input type="checkbox" name="esporte" value="f1" /> 🏎️ Fórmula 1</label>
+                <label class="chip"><input type="checkbox" name="esporte" value="tenis" /> 🎾 Tênis</label>
+                <label class="chip"><input type="checkbox" name="esporte" value="copa" /> 🏆 Copa 2026</label>
+                <label class="chip"><input type="checkbox" name="esporte" value="outro" /> Outro</label>
+              </div>
+            </div>
+ 
+            <div class="form-group">
+              <label for="mensagem">Mensagem <span class="req">*</span></label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+              <span class="char-hint">Mínimo 20 caracteres</span>
+            </div>
+ 
+            <div class="form-group">
+              <label for="como">Como nos encontrou?</label>
+              <select id="como" name="como">
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="google">Pesquisa no Google</option>
+                <option value="redes">Redes sociais</option>
+                <option value="amigo">Indicação de amigo</option>
+                <option value="tv">TV / Rádio</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+ 
+            <div class="form-group form-check">
+              <label class="check-label">
+                <input type="checkbox" name="newsletter" id="newsletter" />
+                <span>Quero receber a newsletter Arena com as últimas notícias esportivas</span>
+              </label>
+            </div>
+ 
+            <div class="form-group form-check">
+              <label class="check-label">
+                <input type="checkbox" name="termos" id="termos" required />
+                <span>Li e aceito os <a href="#" class="form-link">Termos de Uso</a> e a <a href="#" class="form-link">Política de Privacidade</a> <span class="req">*</span></span>
+              </label>
+            </div>
+ 
+            <button type="submit" class="btn-submit">
+              <span class="btn-text">Enviar Mensagem</span>
+              <span class="btn-icon">→</span>
+            </button>
+ 
+            <div class="form-success" id="formSuccess">
+              ✅ Mensagem enviada com sucesso! Retornaremos em até 2 dias úteis.
+            </div>
+          </form>
+ 
+          <div class="contact-sidebar">
+            <div class="info-card">
+              <h3>Canais Diretos</h3>
+              <ul class="info-list" role="list">
+                <li>
+                  <span class="info-icon">📞</span>
+                  <div>
+                    <strong>Telefone / Redação</strong>
+                    <p>+55 (61) 991713367</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="info-icon">📧</span>
+                  <div>
+                    <strong>E-mail Editorial</strong>
+                    <p>redacao@arenaesportes.com.br</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="info-icon">🏢</span>
+                  <div>
+                    <strong>Endereço</strong>
+                    <p>Céu Azul<br />Valparaiso - Gols, 72871074</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+ 
+            <div class="info-card redacao-card">
+              <h3>Horário de Plantão</h3>
+              <p>Nossa equipe de jornalistas acompanha os principais eventos esportivos globalmente 24 horas por dia, 7 dias por semana.</p>
+              <div class="plantao-status">
+                <span class="status-dot pulsed"></span>
+                <span>Redação em tempo real para a Copa 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+ 
+    </main>
+ 
+    <footer class="main-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo">Arena<span>.</span></span>
+          <p>O seu portal definitivo de notícias, tabelas, coberturas ao vivo e os bastidores do mundo esportivo.</p>
+        </div>
+        <div class="footer-links-grid">
+          <div>
+            <h4>Portal</h4>
+            <ul>
+              <li><label for="tab-home">Início</label></li>
+              <li><label for="tab-classificacao">Classificação</label></li>
+              <li><label for="tab-galeria">Galeria</label></li>
+              <li><label for="tab-contato">Contato</label></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Parceiros</h4>
+            <ul>
+              <li><a href="https://ge.globo.com" target="_blank" rel="noopener">GE Globo</a></li>
+              <li><a href="https://www.uol.com.br/esporte" target="_blank" rel="noopener">UOL Esporte</a></li>
+              <li><a href="https://www.espn.com.br" target="_blank" rel="noopener">ESPN Brasil</a></li>
+              <li><a href="https://sportv.globo.com" target="_blank" rel="noopener">Sportv</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Arena — Notícias Esportivas. Todos os direitos reservados.</p>
+        <div class="footer-legal">
+          <a href="#">Termos de Uso</a>
+          <a href="#">Privacidade</a>
+        </div>
+      </div>
+    </footer>
+ 
+  </div>
+ 
+  <script>
+    function handleSubmit(event) {
+      event.preventDefault();
+      
+      const form = event.target;
+      const successMessage = document.getElementById('formSuccess');
+      const submitBtn = form.querySelector('.btn-submit');
+      
+      // Validação simples do tamanho da mensagem
+      const mensagemInput = document.getElementById('mensagem');
+      if (mensagemInput.value.trim().length < 20) {
+        alert('A mensagem deve conter pelo menos 20 caracteres.');
+        return;
+      }
+ 
+      // Simulação de envio
+      if (submitBtn) submitBtn.disabled = true;
+      
+      setTimeout(() => {
+        if (successMessage) {
+          successMessage.style.display = 'block';
+          successMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+        form.reset();
+        if (submitBtn) submitBtn.disabled = false;
+      }, 800);
+    }
+  </script>
+</body>
+</html>
